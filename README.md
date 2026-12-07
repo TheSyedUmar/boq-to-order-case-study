@@ -31,7 +31,7 @@ Three buyers were interviewed in person (December 2026).
 | --- | --- | --- | --- | --- |
 | Ankit, civil contractor, 4 sites | WhatsApp list or voice note to dealers, then calls to negotiate | 3–5 hours | Delays, same-day price jumps, idle labour | Yes, if it saves ~2 hours |
 | Imran, building-material dealer | WhatsApp photo to distributor, then a call; no apps | 45 min – 3 hours | Price changes, wrong grade or size delivered | Yes, if it reads messy handwriting |
-| Priya, site engineer | Excel rows sent to 3–4 dealers on WhatsApp, then calls | 4–6 hours over 1–2 days | Late delivery, silent brand or gauge substitutions | Yes, to avoid typing ~50 lines |
+| Priyank, site engineer | Excel rows sent to 3–4 dealers on WhatsApp, then calls | 4–6 hours over 1–2 days | Late delivery, silent brand or gauge substitutions | Yes, to avoid typing ~50 lines |
 
 **What all three said**
 
