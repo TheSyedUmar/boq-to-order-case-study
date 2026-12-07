@@ -2,7 +2,7 @@
 
 An AI feature that lets construction buyers upload a bill of quantities (BOQ) — a WhatsApp photo, PDF or Excel — and get a priced, ready-to-confirm cart, instead of spending hours calling suppliers.
 
-**Full case study (with all tables):** [View the doc](https://claude.ai/artifact/UA71Wsrrm8eUWfRxxxj628)
+**Full case study report:** [View on Google Docs](https://docs.google.com/document/d/1YTKJUwUhmbCcjxPrMRdAOe5MjoFhMd6d/edit?usp=sharing)
 
 | | |
 | --- | --- |
@@ -65,10 +65,10 @@ Three buyers were interviewed in person (December 2026).
 
 | | |
 | --- | --- |
-| ![Birla Pivot request quote](screenshots/01-birla-pivot-request-quote.png) | ![Birla Pivot credit](screenshots/02-birla-pivot-credit.png) |
-| ![Moglix menu](screenshots/03-moglix-menu.png) | ![Moglix bulk enquiry](screenshots/04-moglix-bulk-enquiry.png) |
-| ![Infra.Market menu](screenshots/05-infra-market-menu.png) | ![Infra.Market enquire](screenshots/06-infra-market-enquire.png) |
-| ![OfBusiness get quote](screenshots/07-ofbusiness-get-quote.png) | ![OfBusiness spec picker](screenshots/08-ofbusiness-spec-picker.png) |
+| ![Birla Pivot request quote](01-birla-pivot-request-quote.png) | ![Birla Pivot credit](02-birla-pivot-credit.png) |
+| ![Moglix menu](03-moglix-menu.png) | ![Moglix bulk enquiry](04-moglix-bulk-enquiry.png) |
+| ![Infra.Market menu](05-infra-market-menu.png) | ![Infra.Market enquire](06-infra-market-enquire.png) |
+| ![OfBusiness get quote](07-ofbusiness-get-quote.png) | ![OfBusiness spec picker](08-ofbusiness-spec-picker.png) |
 
 ## 5. PRD summary
 
@@ -87,16 +87,16 @@ Three buyers were interviewed in person (December 2026).
 
 ## 6. User stories and Jira
 
-10 stories across 2 sprints — full list with acceptance criteria in [`jira/boq-to-order-stories.csv`](jira/boq-to-order-stories.csv).
+10 stories across 2 sprints — full list with acceptance criteria in [`boq-to-order-stories.csv`](boq-to-order-stories.csv).
 
 - **Sprint 1 (core flow):** upload, read lines, match products, show original line, edit before confirming.
 - **Sprint 2 (trust and tracking):** unit conversion, unusual-quantity warning, alternatives for missing items, metrics dashboard, landed price + stock + delivery slot.
 
-![Jira backlog grouped by sprint](screenshots/10-jira-sprints.png)
+![Jira backlog grouped by sprint](10-jira-sprints.png)
 
 ## 7. AI prototype and UAT
 
-Gemini was used as the BOQ reader with [this prompt](prototype/prompt.md), on 3 BOQs in the formats the interviewees described.
+Gemini was used as the BOQ reader with [this prompt](prompt.md), on 3 BOQs in the formats the interviewees described.
 
 | BOQ | Lines | Read correctly | Correct status |
 | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ Gemini was used as the BOQ reader with [this prompt](prototype/prompt.md), on 3 
 | C: WhatsApp text with 4 traps | 6 | 6 | 6 |
 | **Total** | **20** | **20 (100%)** | **16 (80%)** |
 
-<img src="screenshots/11-handwritten-boq.png" alt="Handwritten BOQ" width="300">
+<img src="11-handwritten-boq.png" alt="Handwritten BOQ" width="300">
 
 **Defects logged**
 
